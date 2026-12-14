@@ -22,20 +22,10 @@ python -m pip install -e '.[classroom,kaggle]'
 Нажми **Generate New Token** в настройках Kaggle. Выполни команду, вставь токен и нажми Enter. [Настройки API Kaggle](https://www.kaggle.com/settings/api)
 
 ```bash
-(
-  printf 'Токен Kaggle: '
-  IFS= read -rs kaggle_token && [ -n "$kaggle_token" ] || exit 1
-  printf '\n'
-  umask 077
-  mkdir -p ~/.kaggle || exit 1
-  token_file=$(mktemp ~/.kaggle/access_token.XXXXXX) || exit 1
-  trap 'rm -f -- "$token_file"' EXIT
-  printf '%s\n' "$kaggle_token" > "$token_file" &&
-    mv -f -- "$token_file" ~/.kaggle/access_token
-)
+seminar-setup
 ```
 
-Kaggle будет читать токен из `~/.kaggle/access_token` при следующих запусках.
+Команда сохранит токен в `~/.kaggle/access_token`. Ввести его достаточно один раз.
 
 ## 4. Открыть ноутбук
 

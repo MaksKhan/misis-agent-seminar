@@ -20,5 +20,8 @@ dependencies = [
 classroom = ["ipykernel>=6", "jupyterlab>=4", "plotly>=6,<7", "ipywidgets>=8,<9", "mistune>=3,<4"]
 kaggle = ["kaggle>=2.2.5,<3"]
 
+[project.scripts]
+seminar-setup = "support_seminar.setup_kaggle:main"
+
 [tool.setuptools.package-data]
 support_seminar = ["data/*.json", "data/*.tsv"]
