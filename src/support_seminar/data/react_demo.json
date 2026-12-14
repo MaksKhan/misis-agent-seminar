@@ -1,0 +1,83 @@
+{
+  "users": {
+    "u-cinema": {
+      "cards": [],
+      "accounts": [],
+      "operations": [
+        {
+          "operation_id": "o-cinema-1130",
+          "date": "2026-11-30",
+          "amount_minor": 79900,
+          "currency": "RUB",
+          "channel": "online",
+          "merchant": "Онлайн-кинотеатр «Кадр»",
+          "description": "Подписка на онлайн-кинотеатр «Кадр»"
+        }
+      ],
+      "cashback": {
+        "o-cinema-1130": {
+          "status": "ineligible",
+          "reason": "category_not_selected",
+          "category": "Онлайн-кинотеатры"
+        }
+      },
+      "categories": {
+        "2026-11": ["Транспорт", "Аптеки"],
+        "2026-12": ["Онлайн-кинотеатры", "Аптеки"]
+      },
+      "cashback_limits": {
+        "2026-12": {"total_minor": 300000, "remaining_minor": 186000}
+      }
+    },
+    "u-pharmacy": {
+      "cards": [],
+      "accounts": [],
+      "operations": [
+        {
+          "operation_id": "o-rigla-1206",
+          "date": "2026-12-06",
+          "amount_minor": 120000,
+          "currency": "RUB",
+          "channel": "store",
+          "merchant": "Ригла",
+          "description": "Покупка в аптеке «Ригла»"
+        },
+        {
+          "operation_id": "o-gorzdrav-1206",
+          "date": "2026-12-06",
+          "amount_minor": 84000,
+          "currency": "RUB",
+          "channel": "store",
+          "merchant": "Горздрав",
+          "description": "Покупка в аптеке «Горздрав»"
+        }
+      ],
+      "cashback": {
+        "o-rigla-1206": {"status": "credited", "amount_minor": 6000},
+        "o-gorzdrav-1206": {
+          "status": "ineligible",
+          "reason": "purchase_refunded",
+          "reason_text": "Покупка была возвращена до начисления кешбэка."
+        }
+      },
+      "categories": {"2026-12": ["Аптеки"]}
+    }
+  },
+  "cases": {
+    "cinema-cashback": {
+      "user_id": "u-cinema",
+      "as_of": "2026-12-13",
+      "question": "30 ноября оплатил подписку на кинотеатр за 799 ₽. Почему не пришёл кешбэк, у меня же была выбрана категория на онлайн-кинотеатры или нет? И сколько, кстати, у меня ещё осталось лимита кешбэка?"
+    },
+    "card-cash-overthinking": {
+      "user_id": "u-001",
+      "as_of": "2026-12-13",
+      "question": "Сколько наличных ещё могу снять сегодня с основной карты? В приложении вижу ещё и общий лимит, поэтому хочу узнать именно остаток."
+    },
+    "pharmacy-overclarifying": {
+      "user_id": "u-pharmacy",
+      "as_of": "2026-12-13",
+      "question": "Почему в аптеке не пришёл кешбэк за 6 декабря?"
+    }
+  }
+}

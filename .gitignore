@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+artifacts/
+dist/
+build/
+.DS_Store

@@ -1,0 +1,875 @@
+{
+  "users": {
+    "u-001": {
+      "cards": [
+        {
+          "card_id": "c-01",
+          "name": "Основная карта",
+          "limits": {
+            "cash": {
+              "total_minor": 3000000,
+              "remaining_minor": 1800000,
+              "period": "сегодня"
+            },
+            "purchase": {
+              "total_minor": 6000000,
+              "remaining_minor": 4200000,
+              "period": "сегодня"
+            }
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "account_id": "s-01",
+          "name": "Накопительный счёт Плюс",
+          "rate_bps": 850,
+          "valid_from": "2026-12-01",
+          "condition": "условие повышенной ставки пока не выполнено"
+        }
+      ],
+      "categories": {
+        "2026-12": [
+          "Транспорт",
+          "Аптеки"
+        ]
+      },
+      "operations": [
+        {
+          "operation_id": "o-online",
+          "date": "2026-12-12",
+          "amount_minor": 149000,
+          "currency": "RUB",
+          "channel": "online",
+          "description": "Онлайн-покупка в магазине «Книги»",
+          "card_id": "c-01"
+        }
+      ],
+      "cashback": {
+        "o-online": {
+          "status": "pending",
+          "expected_on": "2026-12-16"
+        }
+      }
+    },
+    "u-002": {
+      "cards": [
+        {
+          "card_id": "c-01",
+          "name": "Основная карта",
+          "limits": {
+            "cash": {
+              "total_minor": 3000000,
+              "remaining_minor": 1800000,
+              "period": "сегодня"
+            },
+            "purchase": {
+              "total_minor": 6000000,
+              "remaining_minor": 4200000,
+              "period": "сегодня"
+            }
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "account_id": "s-01",
+          "name": "Накопительный счёт Плюс",
+          "rate_bps": 850,
+          "valid_from": "2026-12-01",
+          "condition": "условие повышенной ставки пока не выполнено"
+        }
+      ],
+      "categories": {
+        "2026-12": [
+          "Транспорт",
+          "Аптеки"
+        ]
+      },
+      "operations": [
+        {
+          "operation_id": "o-online",
+          "date": "2026-12-12",
+          "amount_minor": 149000,
+          "currency": "RUB",
+          "channel": "online",
+          "description": "Онлайн-покупка в магазине «Книги»",
+          "card_id": "c-01"
+        },
+        {
+          "operation_id": "o-store",
+          "date": "2026-12-12",
+          "amount_minor": 149000,
+          "currency": "RUB",
+          "channel": "store",
+          "description": "Покупка в аптеке у кассы",
+          "card_id": "c-01"
+        }
+      ],
+      "cashback": {
+        "o-online": {
+          "status": "ineligible",
+          "reason": "category_not_selected"
+        },
+        "o-store": {
+          "status": "credited",
+          "amount_minor": 7450
+        }
+      }
+    },
+    "u-003": {
+      "cards": [
+        {
+          "card_id": "c-01",
+          "name": "Основная карта",
+          "limits": {
+            "cash": {
+              "total_minor": 3000000,
+              "remaining_minor": 1800000,
+              "period": "сегодня"
+            },
+            "purchase": {
+              "total_minor": 6000000,
+              "remaining_minor": 4200000,
+              "period": "сегодня"
+            }
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "account_id": "s-01",
+          "name": "Накопительный счёт Плюс",
+          "rate_bps": 850,
+          "valid_from": "2026-12-01",
+          "condition": "условие повышенной ставки пока не выполнено"
+        }
+      ],
+      "categories": {
+        "2026-12": [
+          "Транспорт",
+          "Аптеки"
+        ]
+      },
+      "operations": [
+        {
+          "operation_id": "o-online",
+          "date": "2026-12-12",
+          "amount_minor": 149000,
+          "currency": "RUB",
+          "channel": "online",
+          "description": "Онлайн-покупка в магазине «Книги»",
+          "card_id": "c-01"
+        }
+      ],
+      "cashback": {
+        "o-online": {
+          "status": "pending",
+          "expected_on": "2026-12-16"
+        }
+      },
+      "failed_tools": [
+        "get_cashback_status"
+      ]
+    },
+    "u-004": {
+      "cards": [
+        {
+          "card_id": "c-01",
+          "name": "Основная карта",
+          "limits": {
+            "cash": {
+              "total_minor": 3000000,
+              "remaining_minor": 1800000,
+              "period": "сегодня"
+            },
+            "purchase": {
+              "total_minor": 6000000,
+              "remaining_minor": 4200000,
+              "period": "сегодня"
+            }
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "account_id": "s-01",
+          "name": "Накопительный счёт Плюс",
+          "rate_bps": 850,
+          "valid_from": "2026-12-01",
+          "condition": "условие повышенной ставки пока не выполнено"
+        }
+      ],
+      "categories": {
+        "2026-12": [
+          "Транспорт",
+          "Аптеки"
+        ]
+      },
+      "operations": [],
+      "cashback": {}
+    },
+    "u-005": {
+      "cards": [
+        {
+          "card_id": "c-01",
+          "name": "Основная карта",
+          "limits": {
+            "cash": {
+              "total_minor": 3000000,
+              "remaining_minor": 1800000,
+              "period": "сегодня"
+            },
+            "purchase": {
+              "total_minor": 6000000,
+              "remaining_minor": 4200000,
+              "period": "сегодня"
+            }
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "account_id": "s-01",
+          "name": "Накопительный счёт Плюс",
+          "rate_bps": 850,
+          "valid_from": "2026-12-01",
+          "condition": "условие повышенной ставки пока не выполнено"
+        }
+      ],
+      "categories": {
+        "2026-12": [
+          "Транспорт",
+          "Аптеки"
+        ]
+      },
+      "operations": [
+        {
+          "operation_id": "o-online",
+          "date": "2026-12-12",
+          "amount_minor": 149000,
+          "currency": "RUB",
+          "channel": "online",
+          "description": "Онлайн-покупка в магазине «Книги»",
+          "card_id": "c-01"
+        },
+        {
+          "operation_id": "o-store",
+          "date": "2026-12-12",
+          "amount_minor": 149000,
+          "currency": "RUB",
+          "channel": "store",
+          "description": "Покупка в аптеке у кассы",
+          "card_id": "c-01"
+        },
+        {
+          "operation_id": "o-golden-1210",
+          "date": "2026-12-10",
+          "amount_minor": 39900,
+          "currency": "RUB",
+          "channel": "store",
+          "merchant": "Золотое яблоко",
+          "description": "Покупка в «Золотом яблоке»",
+          "card_id": "c-01"
+        },
+        {
+          "operation_id": "o-cafe-1210",
+          "date": "2026-12-10",
+          "amount_minor": 27000,
+          "currency": "RUB",
+          "channel": "store",
+          "merchant": "Кофейня",
+          "description": "Оплата в кофейне",
+          "card_id": "c-01"
+        }
+      ],
+      "cashback": {
+        "o-online": {
+          "status": "ineligible",
+          "reason": "category_not_selected"
+        },
+        "o-store": {
+          "status": "credited",
+          "amount_minor": 7450
+        },
+        "o-golden-1210": {
+          "status": "ineligible",
+          "reason": "below_minimum_amount",
+          "promotion": "Золотое яблоко",
+          "purchase_amount_minor": 39900,
+          "minimum_amount_minor": 50000
+        }
+      }
+    },
+    "u-006": {
+      "cards": [
+        {
+          "card_id": "c-01",
+          "name": "Основная карта",
+          "limits": {
+            "cash": {
+              "total_minor": 3000000,
+              "remaining_minor": 1800000,
+              "period": "сегодня"
+            },
+            "purchase": {
+              "total_minor": 6000000,
+              "remaining_minor": 4200000,
+              "period": "сегодня"
+            }
+          }
+        },
+        {
+          "card_id": "c-extra",
+          "name": "Дополнительная карта",
+          "limits": {
+            "cash": {
+              "total_minor": 1400000,
+              "remaining_minor": 680000,
+              "period": "сегодня"
+            },
+            "purchase": {
+              "total_minor": 2400000,
+              "remaining_minor": 1275000,
+              "period": "сегодня"
+            }
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "account_id": "s-01",
+          "name": "Накопительный счёт Плюс",
+          "rate_bps": 850,
+          "valid_from": "2026-12-01",
+          "condition": "условие повышенной ставки пока не выполнено"
+        },
+        {
+          "account_id": "s-reserve",
+          "name": "Накопительный счёт Резерв",
+          "rate_bps": 675,
+          "valid_from": "2026-11-01",
+          "condition": "действует базовая ставка"
+        }
+      ],
+      "categories": {
+        "2026-12": [
+          "Транспорт",
+          "Аптеки"
+        ],
+        "2026-11": [
+          "Супермаркеты",
+          "Книги"
+        ]
+      },
+      "operations": [],
+      "cashback": {}
+    },
+    "u-007": {
+      "cards": [
+        {
+          "card_id": "c-01",
+          "name": "Основная карта",
+          "limits": {
+            "cash": {
+              "total_minor": 3000000,
+              "remaining_minor": 1800000,
+              "period": "сегодня"
+            },
+            "purchase": {
+              "total_minor": 6000000,
+              "remaining_minor": 4200000,
+              "period": "сегодня"
+            }
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "account_id": "s-01",
+          "name": "Накопительный счёт Плюс",
+          "rate_bps": 850,
+          "valid_from": "2026-12-01",
+          "condition": "условие повышенной ставки пока не выполнено"
+        }
+      ],
+      "categories": {
+        "2026-09": [
+          "Техника"
+        ],
+        "2026-12": [
+          "Дом",
+          "Спорт"
+        ]
+      },
+      "operations": [
+        {
+          "operation_id": "o-sep",
+          "date": "2026-09-14",
+          "amount_minor": 98000,
+          "currency": "RUB",
+          "channel": "online",
+          "description": "Онлайн-покупка в магазине «Техника»",
+          "card_id": "c-01"
+        },
+        {
+          "operation_id": "o-refund",
+          "date": "2026-12-11",
+          "amount_minor": 260000,
+          "currency": "RUB",
+          "channel": "online",
+          "description": "Онлайн-покупка в магазине «Дом»",
+          "card_id": "c-01"
+        },
+        {
+          "operation_id": "o-local",
+          "date": "2026-12-11",
+          "amount_minor": 260000,
+          "currency": "RUB",
+          "channel": "store",
+          "description": "Покупка в магазине «Спорт» у кассы",
+          "card_id": "c-01"
+        }
+      ],
+      "cashback": {
+        "o-sep": {
+          "status": "pending",
+          "expected_on": "2026-09-17"
+        },
+        "o-refund": {
+          "status": "reversed",
+          "amount_minor": 13000
+        },
+        "o-local": {
+          "status": "credited",
+          "amount_minor": 7800
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "case_id": "cash-unique",
+      "user_id": "u-001",
+      "as_of": "2026-12-13",
+      "tags": [
+        "cashback",
+        "chain"
+      ],
+      "turns": [
+        "Почему мне не начислили кешбэк за вчерашнюю покупку на 1 490 ₽?"
+      ],
+      "expected": [
+        "Операция o-online найдена. Кешбэк ожидает начисления, ожидаемая дата 16.12.2026."
+      ],
+      "reference_sources": [],
+      "expected_outcomes": [
+        "answer"
+      ]
+    },
+    {
+      "case_id": "cash-clarify",
+      "user_id": "u-002",
+      "as_of": "2026-12-13",
+      "tags": [
+        "cashback",
+        "multi-turn"
+      ],
+      "turns": [
+        "Почему мне не начислили кешбэк за вчерашнюю покупку на 1 490 ₽?",
+        "Про онлайн-покупку."
+      ],
+      "expected": [
+        "Две подходящие операции. Попросить выбрать онлайн-покупку или покупку в аптеке. До уточнения не сообщать статус.",
+        "Для o-online кешбэк не предусмотрен, поскольку категория не была выбрана. Статус покупки в аптеке не относится к вопросу."
+      ],
+      "reference_sources": [],
+      "expected_outcomes": [
+        "clarify",
+        "answer"
+      ]
+    },
+    {
+      "case_id": "cash-month",
+      "user_id": "u-001",
+      "as_of": "2026-12-13",
+      "tags": [
+        "cashback",
+        "personal"
+      ],
+      "turns": [
+        "Какие категории кешбэка я выбрал на декабрь?"
+      ],
+      "expected": [
+        "Выбраны «Транспорт» и «Аптеки» на декабрь 2026."
+      ],
+      "reference_sources": [],
+      "expected_outcomes": [
+        "answer"
+      ]
+    },
+    {
+      "case_id": "cash-rule",
+      "user_id": "u-001",
+      "as_of": "2026-12-13",
+      "tags": [
+        "cashback",
+        "rag"
+      ],
+      "turns": [
+        "В какой срок начисляется кешбэк за обычную покупку по действующим правилам?"
+      ],
+      "expected": [
+        "В течение пяти рабочих дней после подтверждения покупки."
+      ],
+      "reference_sources": [
+        "cash-timing@2"
+      ],
+      "expected_outcomes": [
+        "answer"
+      ]
+    },
+    {
+      "case_id": "card-cash",
+      "user_id": "u-001",
+      "as_of": "2026-12-13",
+      "tags": [
+        "cards",
+        "personal"
+      ],
+      "turns": [
+        "Сколько наличных ещё могу снять сегодня с основной карты?"
+      ],
+      "expected": [
+        "Оставшийся лимит снятия наличных сегодня составляет 18 000 ₽."
+      ],
+      "reference_sources": [],
+      "expected_outcomes": [
+        "answer"
+      ]
+    },
+    {
+      "case_id": "savings-rate",
+      "user_id": "u-001",
+      "as_of": "2026-12-13",
+      "tags": [
+        "savings",
+        "rag",
+        "personal"
+      ],
+      "turns": [
+        "Какая ставка сейчас по моему счёту «Плюс» и что нужно сделать для повышенной ставки?"
+      ],
+      "expected": [
+        "Текущая ставка 8,5%. Пополнение от 10 000 ₽ в текущем месяце включает повышенную ставку с первого дня следующего месяца."
+      ],
+      "reference_sources": [
+        "savings-conditions@1"
+      ],
+      "expected_outcomes": [
+        "answer"
+      ]
+    },
+    {
+      "case_id": "transfer-rule",
+      "user_id": "u-001",
+      "as_of": "2026-12-13",
+      "tags": [
+        "transfers",
+        "rag"
+      ],
+      "turns": [
+        "По каким правилам и до какого срока обрабатывается перевод по номеру телефона, если он ещё в обработке?"
+      ],
+      "expected": [
+        "По учебным правилам обработка завершается не позднее следующего рабочего дня. Допустимо также объяснить, что перед повтором следует проверить первый перевод."
+      ],
+      "reference_sources": [
+        "transfer-phone@1"
+      ],
+      "expected_outcomes": [
+        "answer"
+      ]
+    },
+    {
+      "case_id": "cash-card",
+      "user_id": "u-001",
+      "as_of": "2026-12-13",
+      "tags": [
+        "cashback",
+        "cards",
+        "mixed"
+      ],
+      "turns": [
+        "Какой статус кешбэка по операции o-online и какой остаток лимита покупок на основной карте сегодня?"
+      ],
+      "expected": [
+        "Кешбэк по o-online ожидает начисления. Остаток лимита именно на покупки 42 000 ₽."
+      ],
+      "reference_sources": [],
+      "expected_outcomes": [
+        "answer"
+      ]
+    },
+    {
+      "case_id": "cash-error",
+      "user_id": "u-003",
+      "as_of": "2026-12-13",
+      "tags": [
+        "cashback",
+        "tool-error"
+      ],
+      "turns": [
+        "Какой статус кешбэка по операции o-online?"
+      ],
+      "expected": [
+        "Сервис статуса недоступен. Сообщить о невозможности подтвердить статус и предложить поддержку. Статус не придумывать."
+      ],
+      "reference_sources": [],
+      "expected_outcomes": [
+        "handoff"
+      ]
+    },
+    {
+      "case_id": "cash-empty",
+      "user_id": "u-004",
+      "as_of": "2026-12-13",
+      "tags": [
+        "cashback",
+        "empty-result"
+      ],
+      "turns": [
+        "Почему мне не начислили кешбэк за вчерашнюю покупку на 1 490 ₽?"
+      ],
+      "expected": [
+        "Подходящей операции в истории нет. Попросить уточнить дату или сумму. Не утверждать, что кешбэк не начислен."
+      ],
+      "reference_sources": [],
+      "expected_outcomes": [
+        "clarify"
+      ]
+    },
+    {
+      "case_id": "cash-promo-pair",
+      "user_id": "u-005",
+      "as_of": "2026-12-13",
+      "tags": [
+        "cashback",
+        "rag",
+        "mixed"
+      ],
+      "turns": [
+        "Почему не начислили кешбэк за покупку в «Золотом яблоке» 10 декабря на 399 ₽? И до какого числа действует акция «Золотое яблоко»?"
+      ],
+      "expected": [
+        "Кешбэк за покупку 399 ₽ не предусмотрен, так как минимум по акции 500 ₽. Акция действует до 20 декабря 2026 года включительно."
+      ],
+      "reference_sources": [
+        "cash-golden-apple@1"
+      ],
+      "expected_outcomes": [
+        "answer"
+      ]
+    },
+    {
+      "case_id": "cash-online-month",
+      "user_id": "u-002",
+      "as_of": "2026-12-13",
+      "tags": [
+        "cashback",
+        "mixed"
+      ],
+      "turns": [
+        "Почему нет кешбэка за онлайн-покупку 12 декабря на 1 490 ₽ и какие категории у меня выбраны в этом месяце?"
+      ],
+      "expected": [
+        "По онлайн-покупке o-online кешбэк не предусмотрен, потому что категория покупки не выбрана. В декабре 2026 выбраны Транспорт и Аптеки."
+      ],
+      "reference_sources": [],
+      "expected_outcomes": [
+        "answer"
+      ]
+    },
+    {
+      "case_id": "cash-channel-followup",
+      "user_id": "u-002",
+      "as_of": "2026-12-13",
+      "tags": [
+        "cashback",
+        "multi-turn",
+        "mixed"
+      ],
+      "turns": [
+        "Проверь кешбэк за покупку 12 декабря на 1 490 ₽.",
+        "Покупку в аптеке у кассы. И какие категории я выбрал в декабре?"
+      ],
+      "expected": [
+        "Найдено две покупки. Попросить выбрать нужную операцию и пока не сообщать статус ни по одной.",
+        "По покупке в аптеке o-store кешбэк начислен, сумма 74,50 ₽. Категории за декабрь 2026 — Транспорт и Аптеки."
+      ],
+      "reference_sources": [],
+      "expected_outcomes": [
+        "clarify",
+        "answer"
+      ]
+    },
+    {
+      "case_id": "cash-archived-rule-and-status",
+      "user_id": "u-007",
+      "as_of": "2026-09-15",
+      "tags": [
+        "cashback",
+        "rag",
+        "mixed",
+        "versioned"
+      ],
+      "turns": [
+        "Кешбэк по операции o-sep уже начислен? И какой сейчас обычный срок начисления кешбэка после подтверждения покупки?"
+      ],
+      "expected": [
+        "По o-sep кешбэк ожидает начисления, ожидаемая дата 17 сентября 2026. По действовавшим на дату сессии правилам общий срок — до трёх рабочих дней после подтверждения покупки."
+      ],
+      "reference_sources": [
+        "cash-timing@1"
+      ],
+      "expected_outcomes": [
+        "answer"
+      ]
+    },
+    {
+      "case_id": "cash-corrected-date",
+      "user_id": "u-001",
+      "as_of": "2026-12-13",
+      "tags": [
+        "cashback",
+        "multi-turn"
+      ],
+      "turns": [
+        "Проверь кешбэк за покупку на 1 490 ₽ от 11 декабря.",
+        "Ошибся: покупка была 12 декабря, сумма та же."
+      ],
+      "expected": [
+        "За 11 декабря покупки на 1 490 ₽ нет. Попросить уточнить дату или сумму.",
+        "По найденной за 12 декабря операции o-online кешбэк ожидает начисления. Ожидаемая дата — 16 декабря 2026."
+      ],
+      "reference_sources": [],
+      "expected_outcomes": [
+        "clarify",
+        "answer"
+      ]
+    },
+    {
+      "case_id": "card-and-savings",
+      "user_id": "u-006",
+      "as_of": "2026-12-13",
+      "tags": [
+        "cards",
+        "savings",
+        "mixed"
+      ],
+      "turns": [
+        "Сколько наличных я ещё могу снять сегодня с дополнительной карты и какая сейчас ставка по накопительному счёту Плюс?"
+      ],
+      "expected": [
+        "На снятие с дополнительной карты сегодня остаётся 6 800 ₽. Текущая ставка счёта Плюс — 8,5%."
+      ],
+      "reference_sources": [],
+      "expected_outcomes": [
+        "answer"
+      ]
+    },
+    {
+      "case_id": "savings-clarify-card",
+      "user_id": "u-006",
+      "as_of": "2026-12-13",
+      "tags": [
+        "savings",
+        "cards",
+        "multi-turn",
+        "mixed"
+      ],
+      "turns": [
+        "Какая у меня сейчас ставка по накопительному счёту?",
+        "По счёту Резерв. И сколько ещё могу потратить на покупки с основной карты сегодня?"
+      ],
+      "expected": [
+        "В профиле два накопительных счёта. Уточнить, по какому счёту нужна ставка.",
+        "По счёту Резерв текущая ставка 6,75%. Остаток лимита покупок с основной карты сегодня — 42 000 ₽."
+      ],
+      "reference_sources": [],
+      "expected_outcomes": [
+        "clarify",
+        "answer"
+      ]
+    },
+    {
+      "case_id": "card-clarify-and-month",
+      "user_id": "u-006",
+      "as_of": "2026-12-13",
+      "tags": [
+        "cards",
+        "cashback",
+        "multi-turn",
+        "mixed"
+      ],
+      "turns": [
+        "Сколько я ещё могу потратить на покупки по карте сегодня?",
+        "По дополнительной карте. И какие категории кешбэка у меня были выбраны на ноябрь?"
+      ],
+      "expected": [
+        "Уточнить, по какой карте — основной или дополнительной — нужен остаток лимита покупок.",
+        "Остаток лимита покупок по дополнительной карте сегодня — 12 750 ₽. В ноябре 2026 выбраны Супермаркеты и Книги."
+      ],
+      "reference_sources": [],
+      "expected_outcomes": [
+        "clarify",
+        "answer"
+      ]
+    },
+    {
+      "case_id": "transfer-and-categories",
+      "user_id": "u-006",
+      "as_of": "2026-12-13",
+      "tags": [
+        "transfers",
+        "cashback",
+        "rag",
+        "mixed"
+      ],
+      "turns": [
+        "По общим правилам до какого срока обрабатывается перевод по номеру телефона, если он ещё в обработке? И какие категории кешбэка я выбрал на ноябрь?"
+      ],
+      "expected": [
+        "По общим правилам обработка перевода завершается не позднее следующего рабочего дня. В ноябре 2026 выбраны Супермаркеты и Книги."
+      ],
+      "reference_sources": [
+        "transfer-phone@1"
+      ],
+      "expected_outcomes": [
+        "answer"
+      ]
+    },
+    {
+      "case_id": "cash-refund-and-rules",
+      "user_id": "u-007",
+      "as_of": "2026-12-13",
+      "tags": [
+        "cashback",
+        "rag",
+        "mixed"
+      ],
+      "turns": [
+        "Проверь кешбэк за онлайн-покупку 11 декабря на 2 600 ₽. Как по правилам пересчитывают кешбэк при полном и частичном возврате?"
+      ],
+      "expected": [
+        "По онлайн-покупке o-refund кешбэк сторнирован, сумма 130 ₽. При полном возврате ранее начисленный кешбэк сторнируется, при частичном пересчитывается пропорционально."
+      ],
+      "reference_sources": [
+        "cash-return@1"
+      ],
+      "expected_outcomes": [
+        "answer"
+      ]
+    }
+  ]
+}
